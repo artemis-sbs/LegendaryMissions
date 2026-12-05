@@ -96,8 +96,11 @@ priority: 20 # Smaller number is higher priority
         details_text = gui_text("$text: No item selected.")
         on change lb.value:
             item = lb.value
-            desc = item.get("long_desc","No description found.")
-            details_text.update(f"$text: {desc}")
+            if item is not None:
+                desc = item.get("long_desc","No description found.")
+                details_text.update(f"$text: {desc}")
+            else:
+                details_text.update(f"$text:No description found.")
         
         on gui_message(details):
             if details_row.is_hidden_by_script:
