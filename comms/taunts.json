@@ -2,7 +2,7 @@
     "kralien": [
         {
             "button": "Taunt ship's condition",
-            "transmit": "You call that a ship? Where I come from that’s a rusting bucket of table scraps!",
+            "transmit": "You call that a ship? Where I come from that's a rusting bucket of table scraps!",
             "failure": "Your ship is rustier and also very stupid, {name}.",
             "success": "Rust you say? Prepare to meet the gods, sniveling infidels!",
             "science": "The ship's hull is battle-scarred and shows extensive repair work from previous battles."
@@ -73,7 +73,7 @@
         {
             "button": "Taunt captain's age",
             "transmit": "Did they brush the dirt off after dragging you out from under a rock? Are you really up for this, old-timer?",
-            "failure": "Wise Terran once told Kraliens, age and treachery triumph over attractive larval stage.",
+            "failure": "Wise Terran once told Kraliens, age and treachery triumph over larval good looks.",
             "success": "Kraliens will teach insolent hatchlings to respect elders. Prepare for painful lessons, {name}!",
             "science": "The captain recently came out of retirement. They may be sensitive about their age."
         },
@@ -103,7 +103,7 @@
             "transmit": "The High Priests must be desperate to put scum like you in a uniform. Stolen anything lately?",
             "failure": "You have confused Kraliens with someone else, {name}. Go bother someone else.",
             "success": "Kraliens not afraid to get blood on uniform, {name}. Kraliens will start with your blood!",
-            "science": "The captain is a former pirate, and may be trying to clean up their repuation by enlisting."
+            "science": "The captain is a former pirate, and may be trying to clean up their reputation by enlisting."
         },
         {
             "button": "Taunt safety record",
@@ -354,7 +354,7 @@
             "transmit": "Hey snot-brain! I bet you're so dumb, you file your taxes with a tail-rasp!",
             "failure": "We have no interest in your attempts at humor, {name}. End communications.",
             "success": "How dare you, {name}! You will not find it so funny when we destroy you!",
-            "science": "The captain has been recongized for his financial skills, but is not regarded as a particularly smart tactician."
+            "science": "The captain has been recognized for his financial skills, but is not regarded as a particularly smart tactician."
         }  
 ],
     "ximni": [
@@ -374,7 +374,7 @@
         },
         {
             "button": "Taunt captain's courage",
-            "transmit": "You wouldn’t dare fight me, you cowering Lepusian mud mouse!",
+            "transmit": "You wouldn't dare fight me, you cowering Lepusian mud mouse!",
             "failure": "I'll get around to fighting you eventually, {name}. Right now I have other enemies to defeat.",
             "success": "I have ten times your courage, {name}! And I am coming to kill you!",
             "science": "One of our agents has reported that the captain is inexperienced and insecure about his own courage."
@@ -447,12 +447,12 @@
         {
             "button": "Taunt captain's drinking",
             "transmit": "Hey you pickled pilsner-pimple! Your crew keeps giving you liquor because they can't stand you when you're sober!",
-            "failure": "Such a useless of a taunt, {name}. Not really worth a tipple.",
+            "failure": "Such a useless taunt, {name}. Not really worth a tipple.",
             "success": "Imma give a toast at yer few... fewum... er.. yer gravy-thing, with the tombstone, {name}! Perp... perp... git ready to die!",
             "science": "The captain is well-known as a twizzled tosspot, and once lost a drinking contest to a robot dog."
         },
         {
-            "button": "Taunt captain flunked out of Naval Academy",
+            "button": "Taunt captain's Academy record",
             "transmit": "Hey you nebula-sucking nilly-nub! The Academy wants you back! They need a deputy assistant bilge-snorkeler!",
             "failure": "That won't work on me, {name}. Never been happier to take off a uniform.",
             "success": "Such a pity, {name}. After I destroy you, nobody will be left to explain to the Academy the biggest mistake they ever made!",
@@ -491,13 +491,13 @@
             "transmit": "Hey, no-name nothing-face! Any last words before we forget everything about you?",
             "failure": "I don't particularly care if you haven't heard of me, {name}. I didn't take up this job to get noticed.",
             "success": "I may not have made a name for myself, {name}. But that will change when I completely destroy you!",
-            "science": "We don't have any reports on this captain or this ship. They must be new, and haven't established a repuation yet."
+            "science": "We don't have any reports on this captain or this ship. They must be new, and haven't established a reputation yet."
         },
 	{
             "button": "Taunt captain with pirate joke",
             "transmit": "Hey, bilge-bat! How do you make a Pirate really angry? Take away his 'P'!",
             "failure": ". . . I don't get it, {name}. Was that supposed to be funny?",
-            "success": "You think that's funny, {name}? Well, here's another pirate joke. I am going to kill all of you! ",
+            "success": "You think that's funny, {name}? Well, here's another pirate joke. I am going to kill all of you!",
             "science": "The captain has absolutely no sense of humor."
         }
 ],
